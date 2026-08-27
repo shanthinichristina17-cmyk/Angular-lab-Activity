@@ -1,0 +1,66 @@
+ .navbar {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  background-color: white;
+  border-bottom: 1px solid #eeeeee;
+  gap: 30px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+
+.logo {
+  width: 105px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111111;
+  font-size: 15px;
+}
+
+.search-box input {
+  width: 210px;
+  height: 38px;
+  padding: 0 15px;
+  border: 1px solid #d5d9e0;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 20px;
+  color: #5c55ff;
+}
+
+.cart span {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.login-btn {
+  width: 103px;
+  height: 40px;
+  border: none;
+  border-radius: 22px;
+  background-color: #5c55ff;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
