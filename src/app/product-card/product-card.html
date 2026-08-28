@@ -1,0 +1,84 @@
+<div
+  appHighlight
+  [ngStyle]="{ opacity: inStock ? 1 : 0.65 }"
+  class="product-card">
+
+  @if (imageUrl) {
+    <img
+      [src]="imageUrl"
+      [alt]="productName"
+      class="product-image"
+    >
+  }
+
+  <p class="font-medium mt-3">
+    {{ productName | uppercase }}
+  </p>
+
+  <p
+    class="stock-badge"
+    [ngClass]="{
+      'available': inStock,
+      'out-of-stock': !inStock
+    }">
+    {{ (inStock ? 'In Stock' : 'Out of Stock') | uppercase }}
+  </p>
+
+  <p class="text-gray-800 text-sm font-medium mt-2">
+    {{ priceInLkr | currency:'LKR':'Rs. ':'1.0-0' }}
+  </p>
+
+  <p class="text-gray-400 text-xs">
+    Total incl. delivery: Rs. {{ totalInLkr | number:'1.0-0' }}
+  </p>
+
+  <p class="text-gray-500 text-xs text-center mt-3 px-2">
+
+    @if (showFullDescription) {
+
+      {{ description }}
+
+    } @else {
+
+      {{ description | shortText:20 }}
+
+    }
+
+  </p>
+
+  @if (description.length > 20) {
+
+    <button
+      (click)="toggleDescription()"
+      class="text-xs text-indigo-500 hover:text-indigo-600 mt-1 cursor-pointer">
+
+      {{ showFullDescription ? 'View less' : 'View more' }}
+
+    </button>
+
+  }
+
+  @if (inStock) {
+
+    <div class="quantity-cart">
+
+      <input
+        #qtyInput
+        type="number"
+        value="1"
+        min="1"
+        max="10"
+        class="quantity-input"
+      >
+
+      <button
+        class="cart-button"
+        (click)="notifyAddToCart(qtyInput.value)">
+        🛒 Add to cart
+      </button>
+
+    </div>
+
+  }
+
+</div> 

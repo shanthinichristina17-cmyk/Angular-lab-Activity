@@ -1,0 +1,35 @@
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 30px;
+}
+
+@media (max-width: 1000px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.no-results {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-results-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.no-results-text {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-top: 5px;
+}

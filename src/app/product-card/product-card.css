@@ -1,0 +1,88 @@
+ .product-card {
+  padding: 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #222;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 5px 0;
+}
+
+.delivery {
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 5px 0;
+}
+
+.quantity-cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.quantity-input {
+  width: 55px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+}
+
+.cart-button {
+  padding: 8px 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+.cart-button:hover {
+  background: #f3f4f6;
+}
+
+.out-of-stock {
+  margin-top: 15px;
+  color: red;
+  font-weight: 500;
+}
+
+.stock-badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.available {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.out-of-stock {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}

@@ -1,0 +1,36 @@
+ <p class="text-sm text-gray-500">
+  Showing {{ filteredProducts.length }} of {{ products.length }} products
+   <span class="text-gray-400">
+    · Prices updated {{ today | date:'mediumDate' }}
+  </span>
+</p>
+
+<div class="product-list">
+
+  @for (product of filteredProducts; track product.name) {
+
+    <app-product-card
+      [productName]="product.name"
+      [price]="product.price"
+      [imageUrl]="product.imageUrl"
+      [inStock]="product.inStock"
+      [description]="product.description">
+    </app-product-card>
+
+  } @empty {
+
+    <div class="no-results">
+
+      <p class="no-results-title">
+        No products match "{{ searchTerm }}"
+      </p>
+
+      <p class="no-results-text">
+        Try a different name, like "Galaxy" or "iPhone".
+      </p>
+
+    </div>
+
+  }
+
+</div>

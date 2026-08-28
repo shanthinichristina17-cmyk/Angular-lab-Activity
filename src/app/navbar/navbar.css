@@ -64,3 +64,36 @@
   font-size: 15px;
   cursor: pointer;
 }
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 250px;
+  height: 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 9999px;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  min-width: 0;
+  background: transparent;
+}
+
+.search-box button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-box svg {
+  flex-shrink: 0;
+}
